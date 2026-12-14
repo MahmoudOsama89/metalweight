@@ -1,0 +1,31 @@
+METAL WEIGHT — PRIVACY & CALCULATION NOTES
+Effective date: 9 December 2026
+Contact: integratedappsforlife@gmail.com
+
+Your calculations stay on your device
+Dimensions, materials, rates, job names and saved jobs are stored in app-private local storage. We do not operate a server or upload your jobs. Android cloud backup is disabled for this app. Uninstalling or clearing app data removes local records. Export important jobs before doing so.
+
+Sharing and exports
+Text sharing sends the estimate to the app you choose. PDF and CSV exports are written to the location you select in the Android document picker. If you choose a cloud provider or messaging app, that provider processes the file under its own policy. Exports may contain your job names and financial estimates.
+
+Purchases
+Google Play handles the optional non-consumable lifetime Pro purchase and payment information. The app reads purchase status and verifies signed purchase information locally. It stores an entitlement flag to keep Pro available offline. Initial purchase and restoration require Google Play and connectivity. Google processes purchase, account and technical information under its own privacy policy: https://policies.google.com/privacy
+We do not receive or store payment-card details. No purchase information is sent to a developer-operated server. Google Play Billing may process purchase and diagnostic information; see https://developer.android.com/google/play/billing
+
+Advertising and analytics
+Version 1.0.0 includes no advertising SDK, analytics SDK, crash-reporting service, accounts, location collection, camera use or contacts access. An internet permission is present for Google Play billing. The app does not request location permission.
+
+Support
+If you email us, we receive the email address, message and attachments you choose to send. Do not include payment-card details. We use correspondence to answer and resolve your request. To request deletion of support correspondence, email integratedappsforlife@gmail.com. Google account and payment records are controlled by Google.
+
+Children
+This is a professional material-estimating utility intended for adults. It is not designed or marketed for children.
+
+Calculation scope
+All results are estimates. Mass = geometric volume × density. Presets (kg/m³): carbon steel 7,850; stainless steel 8,000; aluminium 2,700; copper 8,960; brass 8,500. These are nominal approximate values, not a grade or alloy catalogue. Real density varies with composition and conditions. Enter the supplier's density when known.
+Round and square bars are solid. Tube dimensions are actual outer dimensions, not nominal pipe sizes. Tube walls are uniform. Rectangular and square tubes assume sharp corners; real corner radii, welds and manufacturing tolerances can change mass. No standard section weights are included. Verify against supplier specifications before purchasing, lifting, loading or fabrication. The app does not evaluate structural capacity or safety.
+Length conversion: 1 inch = 0.0254 m; 1 foot = 0.3048 m. Mass conversion: 1 pound = 0.45359237 kg. Cost is weight × price/kg or price/lb, or quantity × price/piece. No tax, labour, waste, delivery charges or foreign exchange is included. Currency labels are labels only.
+Use a decimal point or decimal comma, without thousands separators. Values displayed on screen are rounded; calculations use unrounded values. Exports retain calculation values where applicable.
+
+Changes
+The Play listing and this notice will be updated if the app's data practices change. Contact integratedappsforlife@gmail.com with privacy or calculation questions.
